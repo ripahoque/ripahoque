@@ -1,16 +1,26 @@
-## Hi there 👋
+# Hi, I'm Ripa! 👋
 
-<!--
-**ripahoque/ripahoque** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 CSE Student  
+💻 Aspiring AI/ML Engineer  
+🌱 Currently learning Machine Learning and Deep Learning  
+🧠 Interested in Natural Language Processing (NLP)  
+🚀 Working on real-world AI projects  
 
-Here are some ideas to get you started:
+### 🛠️ Skills & Technologies
+- Python
+- Machine Learning
+- Deep Learning
+- TensorFlow & Keras
+- NLP
+- Pandas & NumPy
+- Scikit-learn
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 📌 Featured Project
+**Chittagonian Cyberbullying Detection Using Deep Learning**
+
+Developed a deep learning-based system to detect toxic and non-toxic comments in the Chittagonian dialect of Bangla.
+
+### 📫 Connect With Me
+- GitHub: https://github.com/ripahoque
+
+✨ Thanks for visiting my profile!
